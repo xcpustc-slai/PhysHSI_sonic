@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "mode": "baseline",
+    "num_envs": 64,
+    "iterations": 1,
+    "num_obs": 738,
+    "num_privileged_obs": 126,
+    "num_actions": 29,
+    "actor_critic_trainable_params": 845371,
+    "amp_trainable_params": 439297,
+    "total_trainable_params": 1284668,
+    "sonic_decoder_frozen_params": 0,
+    "total_runtime_params": 1284668,
+    "gpu_memory_before": {
+      "device": "cuda:0",
+      "device_name": "NVIDIA GeForce RTX 4060 Ti",
+      "total_gib": 15.541015625,
+      "free_gib": 2.2659912109375,
+      "allocated_gib": 0.056226253509521484,
+      "reserved_gib": 0.064453125
+    },
+    "fps": 935,
+    "collection_time_s": 6.507415533065796,
+    "learning_time_s": 0.3370499610900879,
+    "iteration_time_s": 6.844465494155884
+  },
+  "sonic": {
+    "mode": "sonic_onnx",
+    "num_envs": 64,
+    "iterations": 1,
+    "num_obs": 948,
+    "num_privileged_obs": 161,
+    "num_actions": 64,
+    "actor_critic_trainable_params": 979841,
+    "amp_trainable_params": 439297,
+    "total_trainable_params": 1419138,
+    "sonic_decoder_frozen_params": 10184221,
+    "total_runtime_params": 11603359,
+    "gpu_memory_before": {
+      "device": "cuda:0",
+      "device_name": "NVIDIA GeForce RTX 4060 Ti",
+      "total_gib": 15.541015625,
+      "free_gib": 2.19317626953125,
+      "allocated_gib": 0.06872272491455078,
+      "reserved_gib": 0.0703125
+    },
+    "fps": 733,
+    "collection_time_s": 8.419418096542358,
+    "learning_time_s": 0.30750489234924316,
+    "iteration_time_s": 8.726922988891602
+  },
+  "delta": {
+    "trainable_params_abs": 134470,
+    "trainable_params_pct": 10.467295830518086,
+    "runtime_params_abs": 10318691,
+    "runtime_params_pct": 803.2184969190483,
+    "collection_time_abs_s": 1.9120025634765625,
+    "collection_time_pct": 29.381903672221355,
+    "iteration_time_abs_s": 1.8824574947357178,
+    "iteration_time_pct": 27.503352838041863,
+    "fps_abs": -202,
+    "fps_pct": -21.60427807486631
+  },
+  "setup": {
+    "num_envs": 64,
+    "iterations": 1,
+    "rl_device": "cuda:0",
+    "headless": true
+  }
+}
